@@ -1,0 +1,187 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  color: white;
+  background: #eeaeca;
+  background: radial-gradient(
+    circle,
+    rgba(238, 174, 202, 1) 0%,
+    rgba(148, 187, 233, 1) 100%
+  );
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+h1 {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 900;
+  color: azure;
+  background: #3f5efb;
+  background: radial-gradient(
+    circle,
+    rgba(63, 94, 251, 1) 0%,
+    rgba(252, 70, 107, 1) 100%
+  );
+  padding: 25px;
+  border-radius: 20px;
+  margin: 30px auto;
+  width: 700px;
+  border: 3px solid blue;
+  box-shadow: 2px 4px 30px rgba(252, 70, 107, 1);
+}
+
+form {
+  width: 600px;
+  margin: auto;
+  padding: 10px;
+}
+
+fieldset {
+  border: 3px solid rgba(63, 94, 251, 1);
+  border-radius: 25px;
+  padding: 50px;
+  padding-right: 70px;
+  background: #22c1c3;
+  background: #3f5efb;
+  background: radial-gradient(
+    circle,
+    rgba(63, 94, 251, 1) 0%,
+    rgba(252, 70, 107, 1) 100%
+  );
+  margin: 20px auto;
+}
+
+legend {
+  color: aqua;
+  font-weight: 900px;
+  font-size: 20px;
+  padding: 8px 25px;
+  background: #020024;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 35%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  border-radius: 25px;
+  border: 2px solid rgba(252, 70, 107, 1);
+}
+
+table {
+  width: 100%;
+}
+td {
+  padding: 12px 20px;
+}
+
+label {
+  color: rgb(70, 252, 131);
+  font-weight: 900;
+  font-size: 15px;
+}
+input,
+select,
+textarea {
+  border-radius: 13px;
+  padding: 14px;
+  font-size: 15px;
+  width: 100%;
+}
+
+input {
+  background: #020024;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 0%,
+    rgba(3, 153, 216, 1) 7%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  font-weight: 600;
+  border: 2px solid rgba(0, 212, 255, 1);
+}
+
+input[type="radio"] {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  border: 3px solid rgba(34, 193, 195, 1);
+}
+input[type="file"] {
+  background: #eeaec9;
+  border: 3px solid salmon;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 600;
+}
+button {
+  background: #020024;
+  background: linear-gradient(
+    90deg,
+    rgba(2, 0, 36, 1) 0%,
+    rgba(9, 9, 121, 1) 0%,
+    rgba(3, 153, 216, 1) 7%,
+    rgba(0, 212, 255, 1) 100%
+  );
+  font-weight: 600;
+  border: 2px solid rgba(0, 212, 255, 1);
+  border-radius: 13px;
+  padding: 14px;
+  font-size: 15px;
+  width: 100%;
+  margin: 5px;
+}
+select {
+  background: #eeaec9;
+  border: 2px solid rgba(0, 212, 255, 1);
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  width: 100%;
+}
+
+textarea {
+  background: #eeaec9;
+  border: 2px solid rgba(0, 212, 255, 1);
+  font-size: 15px;
+  font-weight: 600;
+  width: 100%;
+  resize: none;
+}
+
+p {
+  display: none;
+  color: aliceblue;
+  background: #eeaec9;
+  font-family: monospace;
+  font-size: 13px;
+  padding: 10px 15px;
+  border-radius: 10px;
+  margin: 8px 0;
+  border: 2px solid rgba(0, 212, 255, 1);
+  font-weight: 600;
+}
+
+input:focus + p {
+  display: block;
+}
+
+img {
+  display: none;
+  height: 20px;
+  width: 20px;
+}
+
+input[type="text"]:focus:valid + p ~ img.valid {
+  display: inline;
+}
+input[type="text"]:focus:invalid + p ~ img.invalid {
+  display: inline;
+}
+h1:hover {
+  box-shadow: red;
+  cursor: pointer;
+}

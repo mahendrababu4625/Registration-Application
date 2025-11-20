@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css" />
+  </head>
+  <body>
+    <h1>Course Registration Form</h1>
+    <form>
+      <fieldset>
+        <legend>Personal Details</legend>
+        <table>
+          <tr>
+            <td><label for="">First Name</label></td>
+            <td>
+              <input
+                type="text"
+                name="Ex:mahendra"
+                id=""
+                placeholder="Ex:mahendra"
+              />
+              <p>Enter your first name</p>
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label for="">Surname</label>
+            </td>
+            <td>
+              <input type="text" name="Surname" id="" placeholder="Ex:B" />
+              <p>Enter your Surname</p>
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Mobile Number</label></td>
+            <td>
+              <input
+                type="tel"
+                name="Mobile Number "
+                id=""
+                placeholder="Ex:123456789"
+              />
+              <p>Enter your mobile number</p>
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Email</label></td>
+            <td>
+              <input
+                type="text"
+                name="Email"
+                id=""
+                placeholder="Ex:munna@gmail.com"
+              />
+              <p>Enter your valid email</p>
+              <img class="valid"
+                src="https://cdn-icons-png.flaticon.com/128/14090/14090371.png"
+                alt=""
+              />
+              <img class="invalid"
+                src="https://cdn-icons-png.flaticon.com/128/16334/16334287.png"
+                alt=""
+              />
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Password</label></td>
+            <td>
+              <input
+                type="password"
+                name="Password"
+                id=""
+                placeholder="Ex:min 5 Characters"
+              />
+              <p>Enter your password</p>
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Confirm Password</label></td>
+            <td>
+              <input
+                type="password"
+                name="Confirm Password"
+                id=""
+                placeholder="Ex:min 5 Characters"
+              />
+              <p>Enter your confirm password</p>
+              <br />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">DOB</label></td>
+            <td>
+              <input type="date" name="DOB" id="" /><br />
+              <p>Enter your date of birth</p>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Gender</label></td>
+            <td>
+              <input type="radio" name="Gender" id="" value="M" />Male
+              <input type="radio" name="Gender" id="" value="F" />Female
+              <input type="radio" name="Gender" id="" value="C" />Custom <br />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Select Country</label></td>
+            <td>
+              <select name="" id="">
+                <option value="India">India</option>
+                <option value="USA">USA</option>
+                <option value="RUSSIA">RUSSIA</option></select
+              ><br />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="">Upload Picture </label></td>
+            <td><input type="file" name="file" id="" /><br /></td>
+          </tr>
+        </table>
+      </fieldset>
+      <fieldset>
+        <legend>Course Details</legend>
+        <label for="">Select Course</label><br />
+        <select name="" id="">
+          <option value="JAVA FULL STACK">JAVA FULL STACK</option>
+          <option value="PYTHON FULL STACK">PYTHON FULL STACK</option>
+          <option value="DEVEOPS">DEVEOPS</option></select
+        ><br />
+        <label for="">Delivery Mode</label>
+        <input type="checkbox" name="Online" id="" />Online
+        <input type="checkbox" name="Online" id="" />Offline
+        <label for="">Comments</label><br />
+        <textarea name="" id=""></textarea><br />
+      </fieldset>
+      <tr>
+        <td><input type="reset" /></td>
+      </tr>
+      <button>Submit</button>
+    </form>
+  </body>
+</html>
